@@ -1,0 +1,293 @@
+/* =====================================================
+   REDISEÑO FINAL  ->  guárdalo como css/rediseno.css
+   Se carga al final: pule lo existente sin romper nada.
+===================================================== */
+
+/* --- Portada: más aire y un marco dorado en la foto --- */
+.hero {
+    min-height: 700px;
+}
+
+.hero-image {
+    position: relative;
+    outline: 1px solid rgba(214, 183, 121, 0.55);
+    outline-offset: 12px;
+}
+
+.hero h1 {
+    letter-spacing: -0.5px;
+}
+
+/* --- Misión: texto más grande, como cita editorial --- */
+.intro p {
+    font-size: 17px;
+    line-height: 2;
+    color: var(--text);
+}
+
+/* --- Tarjetas de experiencias: números más sutiles --- */
+.experience-card {
+    border-radius: 18px;
+}
+
+.card-number {
+    color: #efe6f5;
+    font-size: 44px;
+}
+
+/* --- Mapa: marco más elegante --- */
+.map-image-container {
+    border-width: 2px;
+}
+
+/* --- Videos: enlace de respaldo --- */
+.video-fallback {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 700;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s, color 0.3s;
+}
+
+.video-fallback:hover {
+    color: var(--navy);
+    border-bottom-color: var(--gold);
+}
+
+.video-fallback i {
+    color: #e0245e;
+    font-size: 16px;
+}
+
+/* --- Desafío: tarjeta con acento dorado --- */
+.quiz-container {
+    border-top: 5px solid var(--gold);
+}
+
+.answer-button {
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.answer-button:hover:not(:disabled) {
+    transform: translateX(4px);
+}
+
+/* --- Muro: mensajes con borde lateral --- */
+.wall-post {
+    border-left: 4px solid var(--purple-light);
+}
+
+.wall-form-card {
+    border-top: 5px solid var(--gold);
+}
+
+/* --- Línea del tiempo: años con más presencia --- */
+.timeline-date {
+    font-size: 40px;
+    line-height: 1;
+}
+
+.timeline-card {
+    border-top: 3px solid var(--gold);
+}
+
+/* --- Certificado: botón de generar más visible --- */
+.certificate-form {
+    border-top: 5px solid var(--gold);
+}
+
+/* --- Pie de página --- */
+.footer-credit {
+    margin-top: 6px !important;
+    color: var(--gold) !important;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.footer .logo {
+    display: inline-block;
+}
+
+/* --- Menú: con 6 enlaces, evita que se amontone --- */
+@media (max-width: 1150px) {
+    .navbar-links {
+        gap: 16px;
+    }
+
+    .navbar-links a {
+        font-size: 13px;
+    }
+
+    .btn-nav {
+        padding: 11px 20px;
+    }
+}
+
+/* --- Celular: ajustes finos --- */
+@media (max-width: 700px) {
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-image {
+        outline-offset: 8px;
+        margin: 8px;
+    }
+
+    .intro p {
+        font-size: 15.5px;
+    }
+
+    .navbar-links a.active-link::after {
+        width: 40px;
+    }
+}
+/* =====================================================
+   LÍNEA DEL TIEMPO MEJORADA
+===================================================== */
+
+/* Leyenda */
+.timeline-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px 28px;
+    margin: -35px auto 55px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.timeline-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-dot {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot-progress { background: var(--purple); }
+.dot-setback  { background: #a33a4a; }
+
+.legend-tag,
+.timeline-tag {
+    display: inline-block;
+    padding: 5px 11px;
+    margin: 0 6px 12px 0;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    font-style: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.tag-world { background: #e9def2; color: var(--purple); }
+.tag-afg   { background: var(--gold); color: var(--navy); }
+
+/* Foto de cada hito */
+.timeline-photo {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    margin: -28px -28px 22px;
+    overflow: hidden;
+    border-radius: 14px 14px 0 0;
+    background: linear-gradient(135deg, #e9def2, #d9c6e8);
+}
+
+.timeline-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.timeline-card:hover .timeline-photo img {
+    transform: scale(1.05);
+}
+
+.timeline-photo figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 22px 16px 10px;
+    color: #fff;
+    font-size: 11px;
+    text-align: left;
+    background: linear-gradient(transparent, rgba(33, 21, 47, 0.85));
+}
+
+/* Avances y retrocesos */
+.timeline-item.is-setback .timeline-card {
+    border-top-color: #a33a4a;
+}
+
+.timeline-item.is-setback .timeline-dot {
+    background: #a33a4a;
+    box-shadow: 0 0 0 2px #a33a4a;
+}
+
+.timeline-item.is-setback .timeline-date {
+    color: #a33a4a;
+}
+
+/* Hitos de Afganistán: borde lateral dorado */
+.timeline-item.is-afg .timeline-card {
+    background: linear-gradient(145deg, #ffffff, #fbf7ee);
+}
+
+/* Último hito: "Hoy" */
+.timeline-item.is-future .timeline-card {
+    background: linear-gradient(145deg, #21152f, #39234e);
+    border-top-color: var(--gold);
+}
+
+.timeline-item.is-future .timeline-date { color: var(--gold); }
+.timeline-item.is-future h3 { color: #fff; }
+.timeline-item.is-future p { color: #ded5e8; }
+
+.timeline-item.is-future .timeline-category {
+    background: rgba(214, 183, 121, 0.18);
+    color: var(--gold);
+}
+
+.timeline-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 18px;
+    padding: 11px 20px;
+    border-radius: 30px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 800;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.timeline-cta:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+/* Celular */
+@media (max-width: 750px) {
+    .timeline-photo {
+        margin: -23px -23px 20px;
+    }
+
+    .timeline-legend {
+        margin-top: -20px;
+    }
+}

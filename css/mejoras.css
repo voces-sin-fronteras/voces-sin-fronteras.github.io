@@ -1,0 +1,628 @@
+/* =====================================================
+   MEJORAS DE DISEÑO + NUEVAS SECCIONES
+   Pega TODO esto al FINAL de tu css/style.css
+   No modifica ningún estilo existente: solo suma.
+===================================================== */
+
+
+/* =========================
+   1. MEJORAS GENERALES
+========================= */
+
+/* Color al seleccionar texto */
+::selection {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* Foco visible para quien navega con teclado */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* Textos de párrafo más cómodos de leer */
+.intro p,
+.content-section > p,
+.section-heading p,
+.map-heading p,
+.videos-heading p {
+    text-wrap: pretty;
+}
+
+/* Títulos mejor equilibrados en 2 o 3 líneas */
+h1, h2 {
+    text-wrap: balance;
+}
+
+/* Etiqueta de sección con una línea dorada al costado */
+.section-label {
+    position: relative;
+    padding-left: 38px;
+}
+
+.section-label::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 26px;
+    height: 2px;
+    background: var(--gold);
+}
+
+/* En secciones centradas, la línea queda a ambos lados */
+.intro .section-label,
+.section-heading .section-label,
+.map-heading .section-label,
+.videos-heading .section-label,
+.af-heading .section-label,
+.ig-heading .section-label,
+.content-section .section-label {
+    padding: 0 38px;
+}
+
+.intro .section-label::after,
+.section-heading .section-label::after,
+.map-heading .section-label::after,
+.videos-heading .section-label::after,
+.af-heading .section-label::after,
+.ig-heading .section-label::after,
+.content-section .section-label::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    width: 26px;
+    height: 2px;
+    background: var(--gold);
+}
+
+.intro .section-label::before,
+.section-heading .section-label::before,
+.map-heading .section-label::before,
+.videos-heading .section-label::before,
+.af-heading .section-label::before,
+.ig-heading .section-label::before,
+.content-section .section-label::before {
+    left: 0;
+}
+
+/* Botón principal: flecha que se desplaza al pasar el mouse */
+.btn-primary i {
+    transition: transform 0.3s;
+}
+
+.btn-primary:hover i {
+    transform: translateX(5px);
+}
+
+/* Barra de progreso de lectura (la crea mejoras.js) */
+.progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    z-index: 2000;
+    background: linear-gradient(90deg, var(--purple-light), var(--gold));
+}
+
+/* Botón para volver arriba (lo crea mejoras.js) */
+.back-to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(33, 21, 47, 0.3);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: all 0.3s;
+    z-index: 1500;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--white);
+    transform: translateY(-4px);
+}
+
+/* Enlace activo en el menú (lo marca mejoras.js) */
+.navbar-links a.active-link {
+    color: var(--gold);
+}
+
+.navbar-links a.active-link::after {
+    width: 100%;
+}
+
+
+/* =========================
+   2. SITUACIÓN EN AFGANISTÁN
+========================= */
+
+.af-section {
+    padding: 110px 9%;
+    background: var(--white);
+}
+
+.af-heading {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.af-heading h2,
+.ig-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 47px);
+    line-height: 1.25;
+    font-weight: 600;
+    margin-bottom: 22px;
+    color: var(--navy);
+}
+
+.af-heading h2 span,
+.ig-heading h2 span {
+    color: var(--purple);
+}
+
+.af-heading p,
+.ig-heading p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.95;
+}
+
+
+/* --- Cifras clave --- */
+
+.af-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1150px;
+    margin: 0 auto 90px;
+    background:
+        radial-gradient(circle at top right, rgba(169, 133, 197, 0.22), transparent 40%),
+        linear-gradient(135deg, #21152f, #39234e);
+    border-radius: 20px;
+    box-shadow: 0 25px 55px rgba(48, 26, 68, 0.22);
+    overflow: hidden;
+}
+
+.af-stat {
+    padding: 48px 28px;
+    text-align: center;
+    border-right: 1px solid rgba(214, 183, 121, 0.22);
+}
+
+.af-stat:last-child {
+    border-right: none;
+}
+
+.af-stat strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 4.6vw, 62px);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--gold);
+    margin-bottom: 16px;
+    font-variant-numeric: tabular-nums;
+}
+
+.af-stat span {
+    display: block;
+    color: #ded5e8;
+    font-size: 13.5px;
+    line-height: 1.7;
+}
+
+
+/* --- Área por área --- */
+
+.af-areas-title {
+    max-width: 1150px;
+    margin: 0 auto 35px;
+}
+
+.af-areas-title h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 30px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e9dff0;
+}
+
+.af-areas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 60px;
+    max-width: 1150px;
+    margin: 0 auto 80px;
+}
+
+.af-area {
+    display: flex;
+    gap: 22px;
+    padding: 30px 0;
+    border-bottom: 1px solid #efe7f5;
+}
+
+.af-area-icon {
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: var(--lavender);
+    color: var(--purple);
+    font-size: 20px;
+}
+
+.af-area h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.af-area p {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.85;
+}
+
+
+/* --- Antes y ahora --- */
+
+.af-compare {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto 80px;
+}
+
+.af-compare-item {
+    flex: 1;
+    padding: 32px 30px;
+    background: #f5f0f8;
+    border-left: 4px solid var(--purple-light);
+    border-radius: 6px 16px 16px 6px;
+}
+
+.af-compare-now {
+    background: #2a1a3b;
+    border-left-color: var(--gold);
+}
+
+.af-compare-year {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--purple);
+    margin-bottom: 10px;
+}
+
+.af-compare-now .af-compare-year {
+    color: var(--gold);
+}
+
+.af-compare-item p {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.8;
+}
+
+.af-compare-now p {
+    color: #ded5e8;
+}
+
+.af-compare-arrow {
+    display: flex;
+    align-items: center;
+    color: var(--purple-light);
+    font-size: 22px;
+}
+
+
+/* --- Resistencia --- */
+
+.af-resistance {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+    max-width: 900px;
+    margin: 0 auto 50px;
+    padding: 40px;
+    background: linear-gradient(145deg, #ffffff, #f8f3fb);
+    border: 1px solid #e9dff0;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+.af-resistance-icon {
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--purple);
+    color: var(--white);
+    font-size: 25px;
+}
+
+.af-resistance h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.af-resistance p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* --- Nota de fuentes --- */
+
+.af-note {
+    max-width: 900px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 12.5px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.af-note i {
+    color: var(--purple-light);
+    margin-right: 6px;
+}
+
+.af-note a {
+    color: var(--purple);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+
+/* =========================
+   3. IGUALDAD DE GÉNERO
+========================= */
+
+.ig-section {
+    padding: 110px 9%;
+    background: #f5f0f8;
+}
+
+.ig-heading {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.ig-pillars {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 1150px;
+    margin: 0 auto 90px;
+}
+
+.ig-pillar {
+    padding: 34px 26px;
+    background: var(--white);
+    border-top: 4px solid var(--gold);
+    border-radius: 4px 4px 16px 16px;
+    box-shadow: 0 6px 22px rgba(49, 28, 67, 0.06);
+}
+
+.ig-pillar i {
+    display: block;
+    color: var(--purple);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.ig-pillar h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.ig-pillar p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* --- Qué puedes hacer --- */
+
+.ig-actions {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 55px;
+    background: var(--white);
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+.ig-actions h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(28px, 3.4vw, 38px);
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.ig-actions ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px 45px;
+    margin-bottom: 45px;
+}
+
+.ig-actions li {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.8;
+}
+
+.ig-actions li i {
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+    border-radius: 50%;
+    background: var(--purple);
+    color: var(--white);
+    font-size: 12px;
+}
+
+.ig-actions li strong {
+    display: block;
+    color: var(--navy);
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.ig-cta {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   4. RESPONSIVE DE LO NUEVO
+========================= */
+
+@media (max-width: 1000px) {
+
+    .af-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .af-stat:nth-child(2) {
+        border-right: none;
+    }
+
+    .af-stat:nth-child(-n+2) {
+        border-bottom: 1px solid rgba(214, 183, 121, 0.22);
+    }
+
+    .ig-pillars {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+
+    .af-section,
+    .ig-section {
+        padding: 80px 7%;
+    }
+
+    .af-areas {
+        grid-template-columns: 1fr;
+    }
+
+    .af-compare {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .af-compare-arrow {
+        justify-content: center;
+        transform: rotate(90deg);
+    }
+
+    .af-resistance {
+        flex-direction: column;
+        padding: 30px 25px;
+    }
+
+    .ig-actions {
+        padding: 35px 24px;
+    }
+
+    .ig-actions ul {
+        grid-template-columns: 1fr;
+    }
+
+    .back-to-top {
+        right: 16px;
+        bottom: 16px;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .af-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .af-stat {
+        border-right: none;
+        border-bottom: 1px solid rgba(214, 183, 121, 0.22);
+    }
+
+    .af-stat:last-child {
+        border-bottom: none;
+    }
+
+    .ig-pillars {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Respeta a quien tiene el movimiento reducido en su sistema */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

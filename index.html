@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>Voces Sin Fronteras</title>
+    <meta name="description" content="Proyecto educativo sobre las voces, historias, culturas y derechos de las mujeres en el mundo.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Orden importante: primero tu CSS, luego las mejoras, al final el rediseño -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mejoras.css">
+    <link rel="stylesheet" href="css/rediseno.css">
+</head>
+
+<body>
+
+<!-- NAVEGACIÓN -->
+<header class="header">
+    <nav class="navbar">
+        <a href="#inicio" class="logo">VOCES <span>SIN FRONTERAS</span></a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="navbar-links" id="navbar">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#experiencias">Experiencias</a></li>
+            <li><a href="#situacion">Situación</a></li>
+            <li><a href="#igualdad">Igualdad</a></li>
+            <li><a href="#historia">Nuestra historia</a></li>
+        </ul>
+
+        <a href="#experiencias" class="btn-nav">Explorar</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- PORTADA -->
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <span class="section-label">UN PROYECTO PARA ESCUCHAR Y APRENDER</span>
+        <h1>
+            Hay voces que merecen
+            <span>cruzar todas las fronteras.</span>
+        </h1>
+        <p>
+            Un espacio educativo para conocer historias, culturas y
+            experiencias de mujeres de diferentes partes del mundo.
+        </p>
+        <a href="#experiencias" class="btn-primary">
+            Descubre las experiencias
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <div class="hero-image">
+        <img src="img/porta2.jpg" alt="Retrato de una mujer, imagen de portada del proyecto">
+    </div>
+</section>
+
+
+<!-- NOSOTROS -->
+<section class="intro" id="nosotros">
+    <span class="section-label">NUESTRA MISIÓN</span>
+    <h2>
+        Conocer otras realidades
+        <span>también transforma el mundo.</span>
+    </h2>
+    <p>
+        Voces Sin Fronteras busca promover el conocimiento, la empatía y la
+        reflexión sobre las experiencias de mujeres en diferentes contextos
+        culturales e históricos.
+    </p>
+</section>
+
+
+<!-- EXPERIENCIAS -->
+<section class="experiences" id="experiencias">
+    <div class="section-heading">
+        <span class="section-label">EXPLORA Y PARTICIPA</span>
+        <h2>
+            Seis experiencias,
+            <span>un mismo propósito.</span>
+        </h2>
+        <p>Recorre nuestras actividades y descubre diferentes formas de aprender.</p>
+    </div>
+
+    <div class="experience-grid">
+
+        <a href="#mapa" class="experience-card">
+            <div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <span class="card-number">01</span>
+            <h3>Mapa explorador</h3>
+            <p>Descubre territorios, culturas e historias.</p>
+            <span class="card-link">Explorar <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#voces" class="experience-card">
+            <div class="card-icon"><i class="fa-solid fa-headphones"></i></div>
+            <span class="card-number">02</span>
+            <h3>Escucha sus voces</h3>
+            <p>Conoce testimonios e historias de mujeres.</p>
+            <span class="card-link">Escuchar <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#desafio" class="experience-card">
+            <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+            <span class="card-number">03</span>
+            <h3>Desafío de conocimientos</h3>
+            <p>Pon a prueba lo que has aprendido.</p>
+            <span class="card-link">Participar <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#muro" class="experience-card">
+            <div class="card-icon"><i class="fa-solid fa-comments"></i></div>
+            <span class="card-number">04</span>
+            <h3>Muro digital</h3>
+            <p>Comparte tus pensamientos y reflexiones.</p>
+            <span class="card-link">Compartir <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#historia" class="experience-card">
+            <div class="card-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+            <span class="card-number">05</span>
+            <h3>Línea del tiempo</h3>
+            <p>Conoce acontecimientos que marcaron la historia.</p>
+            <span class="card-link">Descubrir <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#certificado" class="experience-card">
+            <div class="card-icon"><i class="fa-solid fa-award"></i></div>
+            <span class="card-number">06</span>
+            <h3>Certificado digital</h3>
+            <p>Reconoce tu participación en el recorrido.</p>
+            <span class="card-link">Obtener <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+    </div>
+</section>
+
+
+<!-- 01 MAPA EXPLORADOR -->
+<section class="map-section" id="mapa">
+    <div class="map-heading">
+        <span class="section-label">01 — MAPA EXPLORADOR</span>
+        <h2>Descubre <span>Afganistán.</span></h2>
+        <p>
+            Conoce la ubicación geográfica de Afganistán y descubre su
+            historia, cultura y tradiciones.
+        </p>
+    </div>
+
+    <div class="map-image-container">
+        <img src="img/mapa-afganistan.jpg" alt="Mapa geográfico de Afganistán" class="map-image">
+    </div>
+
+    <p class="map-instruction">
+        <i class="fa-solid fa-map-location-dot"></i>
+        Afganistán: un territorio lleno de historia y cultura.
+    </p>
+</section>
+
+
+<!-- SITUACIÓN DE LAS MUJERES EN AFGANISTÁN -->
+<section class="af-section" id="situacion">
+
+    <div class="af-heading">
+        <span class="section-label">LA SITUACIÓN ACTUAL</span>
+        <h2>
+            Mujeres afganas:
+            <span>una crisis que no debe normalizarse.</span>
+        </h2>
+        <p>
+            En agosto de 2021 los talibanes volvieron al poder. Desde entonces
+            han aprobado más de un centenar de decretos que afectan a mujeres
+            y niñas. ONU Mujeres describe lo que ocurre como la crisis de
+            derechos de las mujeres más grave del mundo.
+        </p>
+    </div>
+
+    <div class="af-stats">
+        <div class="af-stat">
+            <strong data-count="100" data-prefix="+">+100</strong>
+            <span>decretos desde 2021 que restringen los derechos de mujeres y niñas</span>
+        </div>
+        <div class="af-stat">
+            <strong data-count="7" data-suffix="%">7%</strong>
+            <span>de las mujeres tiene empleo, frente al 84% de los hombres</span>
+        </div>
+        <div class="af-stat">
+            <strong data-count="638">638</strong>
+            <span>muertes maternas por cada 100.000 nacidos vivos (2024)</span>
+        </div>
+        <div class="af-stat">
+            <strong data-count="0">0</strong>
+            <span>mujeres en cargos del gobierno de facto. En 2020 ocupaban más del 25% del Parlamento</span>
+        </div>
+    </div>
+
+    <div class="af-areas-title"><h3>Cómo afecta a la vida diaria</h3></div>
+
+    <div class="af-areas">
+        <article class="af-area">
+            <div class="af-area-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+                <h4>Educación</h4>
+                <p>
+                    Desde septiembre de 2021 la educación secundaria está prohibida
+                    para las niñas: su educación formal termina al acabar sexto grado.
+                    A las mujeres tampoco se les permite estudiar medicina ni obstetricia.
+                </p>
+            </div>
+        </article>
+
+        <article class="af-area">
+            <div class="af-area-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <div>
+                <h4>Trabajo</h4>
+                <p>
+                    Las mujeres tienen prohibido trabajar en sectores donde antes
+                    encontraban empleo, como servicios públicos y organizaciones
+                    humanitarias. Menos del 7% tiene una cuenta bancaria o un
+                    servicio financiero móvil.
+                </p>
+            </div>
+        </article>
+
+        <article class="af-area">
+            <div class="af-area-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div>
+                <h4>Salud</h4>
+                <p>
+                    Faltan trabajadoras sanitarias y muchas mujeres no pueden ser
+                    atendidas por médicos varones. Siete de cada diez describen su
+                    salud mental como "mala" o "muy mala".
+                </p>
+            </div>
+        </article>
+
+        <article class="af-area">
+            <div class="af-area-icon"><i class="fa-solid fa-person-walking"></i></div>
+            <div>
+                <h4>Movilidad y seguridad</h4>
+                <p>
+                    Una de cada dos afganas sale de casa como máximo dos veces al mes.
+                    Casi tres cuartas partes se sienten inseguras al salir sin un
+                    <em>mahram</em> (tutor masculino).
+                </p>
+            </div>
+        </article>
+
+        <article class="af-area">
+            <div class="af-area-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <div>
+                <h4>Justicia y familia</h4>
+                <p>
+                    Las mujeres tienen casi cuatro veces menos probabilidades que los
+                    hombres de acceder a la justicia oficial. En 2023, casi el 30% de
+                    las niñas menores de 18 años estaba casada.
+                </p>
+            </div>
+        </article>
+
+        <article class="af-area">
+            <div class="af-area-icon"><i class="fa-solid fa-landmark"></i></div>
+            <div>
+                <h4>Participación política</h4>
+                <p>
+                    Las mujeres están excluidas de la vida política formal. Ya no hay
+                    imágenes de mujeres en oficinas públicas, en la televisión ni en
+                    actos oficiales.
+                </p>
+            </div>
+        </article>
+    </div>
+
+    <div class="af-compare">
+        <div class="af-compare-item">
+            <span class="af-compare-year">2020</span>
+            <p>Las mujeres ocupaban más del 25% de los escaños del Parlamento y podían presentarse a la presidencia.</p>
+        </div>
+        <div class="af-compare-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="af-compare-item af-compare-now">
+            <span class="af-compare-year">Hoy</span>
+            <p>No ocupan ningún cargo en el gobierno de facto.</p>
+        </div>
+    </div>
+
+    <div class="af-resistance">
+        <div class="af-resistance-icon"><i class="fa-solid fa-hand-fist"></i></div>
+        <div>
+            <h3>Aun así, siguen resistiendo</h3>
+            <p>
+                Pese a las restricciones, muchas afganas gestionan sus negocios y trabajan
+                como periodistas, trabajadoras humanitarias y líderes comunitarias. Siguen
+                defendiendo sus derechos y los de toda la población afgana. Pero las
+                organizaciones de mujeres que les prestan apoyo están en riesgo: más de la
+                mitad prevé suspender operaciones o cerrar en el próximo año por los
+                recortes de ayuda internacional.
+            </p>
+        </div>
+    </div>
+
+    <p class="af-note">
+        <i class="fa-solid fa-circle-info"></i>
+        Los talibanes sostienen que respetan los derechos de las mujeres según su
+        interpretación de la ley islámica y la cultura afgana. Organismos como la ONU
+        y más de 40 países han pedido que se eliminen estas restricciones.
+        Datos: ONU Mujeres, "Preguntas frecuentes: cómo es ser mujer hoy día en Afganistán" (agosto de 2026).
+        <a href="https://www.unwomen.org/es/articles/faqs/faqs-afghanistan" target="_blank" rel="noopener noreferrer">Ver fuente</a>
+    </p>
+</section>
+
+
+<!-- IGUALDAD DE GÉNERO -->
+<section class="ig-section" id="igualdad">
+
+    <div class="ig-heading">
+        <span class="section-label">PROMOVER LA IGUALDAD</span>
+        <h2>
+            La igualdad de género
+            <span>es un derecho, no un favor.</span>
+        </h2>
+        <p>
+            Igualdad de género significa que mujeres, hombres, niñas y niños tienen los
+            mismos derechos, oportunidades y respeto. Es además uno de los Objetivos de
+            Desarrollo Sostenible de la ONU (ODS 5). Lo que vive hoy Afganistán nos
+            recuerda que estos derechos pueden perderse si dejamos de defenderlos.
+        </p>
+    </div>
+
+    <div class="ig-pillars">
+        <div class="ig-pillar">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <h4>Educación para todas</h4>
+            <p>Una niña que estudia transforma su vida, su familia y su comunidad.</p>
+        </div>
+        <div class="ig-pillar">
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+            <h4>Autonomía económica</h4>
+            <p>Trabajar y tener dinero propio permite decidir sobre la propia vida.</p>
+        </div>
+        <div class="ig-pillar">
+            <i class="fa-solid fa-shield-heart"></i>
+            <h4>Vida libre de violencia</h4>
+            <p>Toda persona tiene derecho a sentirse segura en casa y en la calle.</p>
+        </div>
+        <div class="ig-pillar">
+            <i class="fa-solid fa-bullhorn"></i>
+            <h4>Voz y participación</h4>
+            <p>Las mujeres deben estar en las mesas donde se toman las decisiones.</p>
+        </div>
+    </div>
+
+    <div class="ig-actions">
+        <h3>Qué puedes hacer tú</h3>
+
+        <ul>
+            <li><i class="fa-solid fa-check"></i><div><strong>Infórmate en fuentes confiables.</strong> Consulta a la ONU, ONU Mujeres, Amnistía Internacional y medios serios, y comparte datos verificados.</div></li>
+            <li><i class="fa-solid fa-check"></i><div><strong>Amplifica sus voces.</strong> Comparte testimonios de mujeres afganas y de activistas, en lugar de hablar por ellas.</div></li>
+            <li><i class="fa-solid fa-check"></i><div><strong>Apoya a organizaciones que trabajan en el terreno.</strong> Con donaciones, voluntariado o difusión de sus campañas.</div></li>
+            <li><i class="fa-solid fa-check"></i><div><strong>Cuestiona los estereotipos de tu entorno.</strong> Los chistes, frases y roles que limitan a las mujeres también empiezan cerca de nosotros.</div></li>
+            <li><i class="fa-solid fa-check"></i><div><strong>Promueve la igualdad en tu casa y en tu colegio.</strong> Reparte las tareas de forma justa y respeta las mismas oportunidades para todos.</div></li>
+            <li><i class="fa-solid fa-check"></i><div><strong>No te quedes callado ante la violencia.</strong> Escucha, acompaña y ayuda a buscar apoyo cuando alguien lo necesite.</div></li>
+        </ul>
+
+        <a href="#muro" class="btn-primary ig-cta">
+            Cuéntanos tu compromiso
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+</section>
+
+
+<!-- 02 ESCUCHA SUS VOCES -->
+<section class="videos-section" id="voces">
+
+    <div class="videos-heading">
+        <span class="section-label">02 — ESCUCHA SUS VOCES</span>
+        <h2>
+            Historias que merecen
+            <span>ser escuchadas.</span>
+        </h2>
+        <p>
+            Cada historia tiene una voz. Escucha, aprende y reflexiona sobre las
+            realidades de las mujeres en el mundo.
+        </p>
+    </div>
+
+    <div class="videos-grid">
+
+        <article class="video-card">
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/Ng7rGyjZidw?rel=0"
+                    title="Una historia que merece ser escuchada"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="video-info">
+                <span class="video-number">VIDEO 01</span>
+                <h3>Una historia que merece ser escuchada</h3>
+                <p>Conoce esta historia y reflexiona sobre su mensaje.</p>
+                <a class="video-fallback" href="https://www.youtube.com/watch?v=Ng7rGyjZidw" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-youtube"></i> ¿No carga? Míralo en YouTube
+                </a>
+            </div>
+        </article>
+
+        <article class="video-card">
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/Tlc6m5NwKS4?rel=0"
+                    title="Voces que inspiran y transforman"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="video-info">
+                <span class="video-number">VIDEO 02</span>
+                <h3>Voces que inspiran y transforman</h3>
+                <p>Descubre nuevas perspectivas a través de este video.</p>
+                <a class="video-fallback" href="https://www.youtube.com/watch?v=Tlc6m5NwKS4" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-youtube"></i> ¿No carga? Míralo en YouTube
+                </a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- 03 DESAFÍO -->
+<section class="challenge-section" id="desafio">
+
+    <div class="challenge-heading">
+        <span class="section-label">03 — PON A PRUEBA TUS CONOCIMIENTOS</span>
+        <h2>
+            ¿Cuánto sabes sobre
+            <span>los derechos de las mujeres?</span>
+        </h2>
+        <p>
+            Responde las siguientes preguntas, aprende nuevos datos y demuestra
+            cuánto conoces sobre la igualdad y los derechos de las mujeres en el mundo.
+        </p>
+    </div>
+
+    <div class="quiz-container">
+
+        <div class="quiz-top">
+            <span id="question-counter">Pregunta 1 de 5</span>
+            <span id="quiz-score">Puntos: 0</span>
+        </div>
+
+        <div class="quiz-progress">
+            <div id="quiz-progress-bar"></div>
+        </div>
+
+        <div id="quiz-content">
+            <h3 id="question-text"></h3>
+            <div id="answer-buttons" class="answer-buttons"></div>
+            <p id="feedback" class="quiz-feedback" aria-live="polite"></p>
+            <button id="next-button" class="quiz-button" hidden>Siguiente pregunta</button>
+        </div>
+
+        <div id="quiz-result" hidden>
+            <h3>¡Desafío completado!</h3>
+            <p id="result-message"></p>
+            <p id="final-score"></p>
+            <button id="restart-button" class="quiz-button">Volver a intentarlo</button>
+        </div>
+
+    </div>
+
+    <div class="challenge-message">
+        <p>
+            <strong>Recuerda:</strong> conocer nuestros derechos es el primer paso
+            para construir un mundo más justo e igualitario.
+        </p>
+    </div>
+</section>
+
+
+<!-- 04 MURO DIGITAL -->
+<section class="wall-section" id="muro">
+
+    <div class="wall-heading">
+        <span class="section-label">04 — COMPARTE TU VOZ</span>
+        <h2>
+            Un espacio para
+            <span>expresarnos libremente.</span>
+        </h2>
+        <p>
+            Comparte tus pensamientos, mensajes y reflexiones. Cada palabra puede
+            inspirar un cambio y ayudar a construir un mundo más justo e igualitario.
+        </p>
+    </div>
+
+    <div class="wall-container">
+
+        <div class="wall-form-card">
+            <div class="wall-form-title">
+                <i class="fa-solid fa-pen-to-square"></i>
+                <h3>Deja tu mensaje</h3>
+            </div>
+
+            <form id="wall-form">
+                <label for="wall-name">Tu nombre</label>
+                <input type="text" id="wall-name" placeholder="Escribe tu nombre" maxlength="35" required>
+
+                <label for="wall-message">Tu reflexión</label>
+                <textarea id="wall-message" placeholder="Escribe aquí tu mensaje..." rows="5" maxlength="300" required></textarea>
+
+                <div class="wall-character-count">Máximo 300 caracteres.</div>
+
+                <button type="submit" class="wall-submit">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Publicar mensaje
+                </button>
+
+                <p id="wall-notice" class="wall-notice" aria-live="polite"></p>
+            </form>
+        </div>
+
+        <div class="wall-posts-container">
+            <div class="wall-posts-heading">
+                <h3>Voces de nuestra comunidad</h3>
+                <span id="wall-count">0 mensajes</span>
+            </div>
+
+            <div id="wall-posts" class="wall-posts">
+                <p class="wall-empty">Aún no hay mensajes. ¡Sé la primera persona en compartir tu voz!</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="wall-message">
+        <i class="fa-solid fa-heart"></i>
+        <p>
+            Tu voz importa. Expresarnos, escucharnos y respetarnos también es una
+            forma de transformar el mundo.
+        </p>
+    </div>
+</section>
+
+
+<!-- 05 LÍNEA DEL TIEMPO -->
+<section class="timeline-section" id="historia">
+
+    <div class="timeline-heading">
+        <span class="section-label">05 — NUESTRA HISTORIA</span>
+        <h2>
+            Una historia de lucha,
+            <span>valentía y transformación.</span>
+        </h2>
+        <p>
+            Los derechos de las mujeres se conquistaron paso a paso y también pueden
+            perderse. Recorre los hitos del mundo y la historia reciente de las
+            mujeres en Afganistán.
+        </p>
+    </div>
+
+    <div class="timeline-legend">
+        <span><i class="legend-dot dot-progress"></i> Avance</span>
+        <span><i class="legend-dot dot-setback"></i> Retroceso</span>
+        <span><i class="legend-tag tag-world">Mundo</i></span>
+        <span><i class="legend-tag tag-afg">Afganistán</i></span>
+    </div>
+
+    <div class="timeline">
+
+        <!-- 1893 -->
+        <article class="timeline-item is-progress">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/1893-voto.jpg" alt="Mujeres sufragistas reclamando el derecho al voto" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Sufragistas y el derecho al voto</figcaption>
+                </figure>
+                <span class="timeline-date">1893</span>
+                <span class="timeline-tag tag-world">Mundo</span>
+                <span class="timeline-category">DERECHO AL VOTO</span>
+                <h3>Nueva Zelanda reconoce el voto femenino</h3>
+                <p>Nueva Zelanda se convirtió en el primer país autónomo en reconocer a las mujeres el derecho a votar en las elecciones parlamentarias.</p>
+            </div>
+        </article>
+
+        <!-- 1945 -->
+        <article class="timeline-item is-progress">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/1945-onu.jpg" alt="Sede de las Naciones Unidas" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Naciones Unidas</figcaption>
+                </figure>
+                <span class="timeline-date">1945</span>
+                <span class="timeline-tag tag-world">Mundo</span>
+                <span class="timeline-category">IGUALDAD DE DERECHOS</span>
+                <h3>Se funda la Organización de las Naciones Unidas</h3>
+                <p>La Carta de las Naciones Unidas reafirmó la igualdad de derechos entre hombres y mujeres como uno de sus principios fundamentales.</p>
+            </div>
+        </article>
+
+        <!-- 1948 -->
+        <article class="timeline-item is-progress">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/1948-derechos-humanos.jpg" alt="Declaración Universal de los Derechos Humanos" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Declaración Universal de los Derechos Humanos</figcaption>
+                </figure>
+                <span class="timeline-date">1948</span>
+                <span class="timeline-tag tag-world">Mundo</span>
+                <span class="timeline-category">DERECHOS HUMANOS</span>
+                <h3>Declaración Universal de los Derechos Humanos</h3>
+                <p>Se proclamó que todas las personas nacen libres e iguales en dignidad y derechos, sin distinción por razón de sexo.</p>
+            </div>
+        </article>
+
+        <!-- 1964 -->
+        <article class="timeline-item is-progress is-afg">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/1964-afganistan-voto.jpg" alt="Mujeres afganas en la década de 1960" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Afganistán, década de 1960</figcaption>
+                </figure>
+                <span class="timeline-date">1964</span>
+                <span class="timeline-tag tag-afg">Afganistán</span>
+                <span class="timeline-category">DERECHO AL VOTO</span>
+                <h3>Las afganas obtienen el derecho a votar</h3>
+                <p>Con una nueva constitución, las mujeres de Afganistán lograron el derecho al voto. Fue un paso importante en una historia de avances que después se vería interrumpida.</p>
+            </div>
+        </article>
+
+        <!-- 1979 -->
+        <article class="timeline-item is-progress">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/1979-cedaw.jpg" alt="Asamblea de las Naciones Unidas" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Asamblea General de la ONU</figcaption>
+                </figure>
+                <span class="timeline-date">1979</span>
+                <span class="timeline-tag tag-world">Mundo</span>
+                <span class="timeline-category">PROTECCIÓN DE DERECHOS</span>
+                <h3>Se aprueba la CEDAW</h3>
+                <p>Las Naciones Unidas adoptaron la Convención sobre la Eliminación de Todas las Formas de Discriminación contra la Mujer, un importante acuerdo internacional.</p>
+            </div>
+        </article>
+
+        <!-- 1995 -->
+        <article class="timeline-item is-progress">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/1995-beijing.jpg" alt="Conferencia Mundial sobre la Mujer en Beijing" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Conferencia Mundial de Beijing</figcaption>
+                </figure>
+                <span class="timeline-date">1995</span>
+                <span class="timeline-tag tag-world">Mundo</span>
+                <span class="timeline-category">PARTICIPACIÓN E IGUALDAD</span>
+                <h3>Conferencia Mundial de Beijing</h3>
+                <p>Se aprobó la Declaración y Plataforma de Acción de Beijing para impulsar la igualdad de género y el empoderamiento de las mujeres.</p>
+            </div>
+        </article>
+
+        <!-- 1996 -->
+        <article class="timeline-item is-setback is-afg">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/1996-primer-regimen.jpg" alt="Kabul durante el primer gobierno talibán" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Kabul, años noventa</figcaption>
+                </figure>
+                <span class="timeline-date">1996</span>
+                <span class="timeline-tag tag-afg">Afganistán</span>
+                <span class="timeline-category">PRIMER RÉGIMEN TALIBÁN</span>
+                <h3>Los talibanes toman Kabul</h3>
+                <p>Durante su primer gobierno (1996-2001) prohibieron a las niñas asistir a la escuela y a las mujeres ir a la universidad y trabajar. Los avances de décadas se detuvieron de golpe.</p>
+            </div>
+        </article>
+
+        <!-- 2001 y 2004 -->
+        <article class="timeline-item is-progress is-afg">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/2004-constitucion.jpg" alt="Niñas estudiando en una escuela de Afganistán" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Niñas en una escuela afgana</figcaption>
+                </figure>
+                <span class="timeline-date">2001 – 2004</span>
+                <span class="timeline-tag tag-afg">Afganistán</span>
+                <span class="timeline-category">RECONSTRUCCIÓN</span>
+                <h3>Los derechos de las mujeres se consagran en la Constitución</h3>
+                <p>Los talibanes fueron desplazados del poder en 2001. La Constitución de 2004 consagró los derechos de las mujeres y la igualdad de género. En 2020, las mujeres ocupaban más del 25% de los escaños del Parlamento.</p>
+            </div>
+        </article>
+
+        <!-- 2015 -->
+        <article class="timeline-item is-progress">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/2015-ods5.jpg" alt="Objetivo de Desarrollo Sostenible 5: igualdad de género" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>ODS 5: igualdad de género</figcaption>
+                </figure>
+                <span class="timeline-date">2015</span>
+                <span class="timeline-tag tag-world">Mundo</span>
+                <span class="timeline-category">DESARROLLO SOSTENIBLE</span>
+                <h3>La igualdad de género en los Objetivos de Desarrollo Sostenible</h3>
+                <p>La Agenda 2030 incorporó el Objetivo 5: lograr la igualdad de género y empoderar a todas las mujeres y niñas.</p>
+            </div>
+        </article>
+
+        <!-- 2021 -->
+        <article class="timeline-item is-setback is-afg">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/2021-regreso-talibanes.jpg" alt="Niñas afganas frente a una escuela" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Niñas y educación en Afganistán</figcaption>
+                </figure>
+                <span class="timeline-date">2021</span>
+                <span class="timeline-tag tag-afg">Afganistán</span>
+                <span class="timeline-category">REGRESO DE LOS TALIBANES</span>
+                <h3>Cae la República y se prohíbe la secundaria a las niñas</h3>
+                <p>El 15 de agosto de 2021 cayó la República Islámica de Afganistán. Desde septiembre de ese año, la educación secundaria está prohibida para las niñas: su educación formal termina en sexto grado.</p>
+            </div>
+        </article>
+
+        <!-- 2022 -->
+        <article class="timeline-item is-setback is-afg">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/2022-universidades.jpg" alt="Mujeres jóvenes con libros" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>El derecho a estudiar</figcaption>
+                </figure>
+                <span class="timeline-date">2022</span>
+                <span class="timeline-tag tag-afg">Afganistán</span>
+                <span class="timeline-category">EDUCACIÓN Y LIBERTADES</span>
+                <h3>Velo obligatorio y universidades cerradas a las mujeres</h3>
+                <p>En mayo de 2022 se ordenó que las mujeres usaran en público un velo que las cubra de pies a cabeza. El 20 de diciembre se les prohibió acceder a la educación universitaria por un periodo indeterminado.</p>
+            </div>
+        </article>
+
+        <!-- 2024 -->
+        <article class="timeline-item is-setback is-afg">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/2024-ley-moral.jpg" alt="Mujeres afganas en un espacio público" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>La vida pública de las mujeres</figcaption>
+                </figure>
+                <span class="timeline-date">2024</span>
+                <span class="timeline-tag tag-afg">Afganistán</span>
+                <span class="timeline-category">VIGILANCIA Y CONTROL</span>
+                <h3>La Ley de la virtud y el vicio</h3>
+                <p>En agosto de 2024 se aprobó la Ley sobre la propagación de la virtud y la prevención del vicio. Concede competencias de vigilancia y detención a miles de agentes y refuerza las restricciones a las mujeres.</p>
+            </div>
+        </article>
+
+        <!-- 2026 -->
+        <article class="timeline-item is-setback is-afg">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/2026-decretos.jpg" alt="Mujer afgana con su familia" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>Cinco años después</figcaption>
+                </figure>
+                <span class="timeline-date">2026</span>
+                <span class="timeline-tag tag-afg">Afganistán</span>
+                <span class="timeline-category">DECRETOS NUEVOS</span>
+                <h3>Cinco años después, la crisis se normaliza</h3>
+                <p>Según ONU Mujeres, el Decreto n.º 12 elimina la igualdad ante la ley entre mujeres y hombres, y el Decreto n.º 18 dificulta que las mujeres pongan fin a un matrimonio. Desde 2021 ya son más de cien los decretos que las afectan.</p>
+            </div>
+        </article>
+
+        <!-- HOY -->
+        <article class="timeline-item is-progress is-future">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <figure class="timeline-photo">
+                    <img src="img/linea/hoy-solidaridad.jpg" alt="Mujeres unidas y solidarias" loading="lazy" onerror="this.parentElement.style.display='none'">
+                    <figcaption>La solidaridad nos une</figcaption>
+                </figure>
+                <span class="timeline-date">Hoy</span>
+                <span class="timeline-tag tag-world">Todas y todos</span>
+                <span class="timeline-category">LA HISTORIA SIGUE</span>
+                <h3>La próxima página la escribimos juntas y juntos</h3>
+                <p>Informarse, amplificar las voces de las afganas, apoyar a las organizaciones de mujeres y combatir los estereotipos en nuestro entorno también es hacer historia.</p>
+                <a href="#igualdad" class="timeline-cta">Qué puedo hacer <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="timeline-message">
+        <i class="fa-solid fa-book-open"></i>
+        <p>
+            La historia nos recuerda que los derechos conquistados son fruto de la
+            lucha de muchas mujeres, y que pueden perderse si dejamos de defenderlos.
+            Los talibanes sostienen que respetan los derechos de las mujeres según su
+            interpretación de la ley islámica; la ONU y más de 40 países han pedido
+            que se eliminen las restricciones.
+        </p>
+    </div>
+</section>
+
+
+<!-- 06 CERTIFICADO DIGITAL -->
+<section class="certificate-section" id="certificado">
+
+    <div class="certificate-heading">
+        <span class="section-label">06 — RECONOCEMOS TU PARTICIPACIÓN</span>
+        <h2>
+            Tu voz también
+            <span>forma parte del cambio.</span>
+        </h2>
+        <p>
+            Has llegado al final de este recorrido. Genera tu certificado de
+            participación y conserva este recuerdo de aprendizaje y reflexión.
+        </p>
+    </div>
+
+    <div class="certificate-form">
+        <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+        <h3>Genera tu certificado</h3>
+        <p>Escribe tu nombre tal como deseas que aparezca en el certificado.</p>
+
+        <form id="certificate-form">
+            <label for="certificate-name">Nombre completo</label>
+            <input type="text" id="certificate-name" placeholder="Ejemplo: María Fernanda López" maxlength="70" required>
+
+            <button type="submit" class="certificate-button">
+                <i class="fa-solid fa-certificate"></i>
+                Generar mi certificado
+            </button>
+
+            <p id="certificate-notice" aria-live="polite"></p>
+        </form>
+    </div>
+
+    <div id="certificate-result" hidden>
+
+        <div class="certificate-paper" id="certificate-paper">
+            <div class="certificate-border">
+                <div class="certificate-content">
+
+                    <div class="certificate-decoration"><i class="fa-solid fa-award"></i></div>
+
+                    <span class="certificate-small-title">VOCES SIN FRONTERAS</span>
+                    <h2>CERTIFICADO</h2>
+                    <h3>DE PARTICIPACIÓN</h3>
+                    <div class="certificate-line"></div>
+
+                    <p class="certificate-presented">Se otorga el presente reconocimiento a:</p>
+                    <h4 id="generated-name"></h4>
+
+                    <p class="certificate-description">
+                        Por participar en la experiencia educativa
+                        <strong>Voces sin Fronteras</strong>, explorando historias,
+                        reflexionando sobre la igualdad de género y reconociendo la
+                        importancia de los derechos de las mujeres.
+                    </p>
+
+                    <p class="certificate-date">Fecha: <span id="generated-date"></span></p>
+
+                    <div class="certificate-footer">
+                        <div class="certificate-signature">
+                            <span class="signature-name">Voces sin Fronteras</span>
+                            <div class="signature-line"></div>
+                            <span class="signature-label">Firma institucional</span>
+                        </div>
+
+                        <div class="certificate-seal">
+                            <i class="fa-solid fa-heart"></i>
+                            <span>IGUALDAD<br>Y RESPETO</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="certificate-actions">
+            <button type="button" id="print-certificate">
+              
+
+                
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="js/certificado.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/muro.js"></script>
+<script src="js/mejoras.js"></script>
